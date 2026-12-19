@@ -1,0 +1,83 @@
+﻿物料ID,类别,品名,品牌,型号或丝印,封装,规格,立创编号,识别,已核件数,可用件数,待点批数,库存状态,照片编号,参考资料
+P1386,连接,短路帽,,,2.54 mm,白色跳线帽，间距 2.54 mm,,规格,0,0,1,先实点,1386,
+P1387,电源,降压转换器,TI,LMR14050SDDAR,DDA-8 + EP,可调输出，5 A 级,,精确,2,2,0,有可用,1387,https://www.ti.com/lit/ds/symlink/lmr14050.pdf
+P1388,显示,单数字数码管,,8011AS,直插,1 位带小数点,,待核,4,0,0,待辨认,1388,
+P1389,磁性,功率电感,,3R9,贴片,标记 3R9，推定 3.9 µH,,待核,0,0,1,待辨认,1389,
+P1390,连接,USB Type-C 母座,,,贴片,橙色胶芯,,待核,0,0,1,待辨认,1390,
+P1391,磁性,功率电感,,4R7,贴片,标记 4R7，推定 4.7 µH,,待核,0,0,2,待辨认,1391 / 1392,
+P1393,电容,陶瓷电容,Chinocera,HGC1206R7106K500NSPJ,1206,10 µF ±10% 50 V X7R,C33546013,精确,4,4,0,有可用,1393,https://www.lcsc.com/product-detail/C33546013.html
+P1394,连接,排母,,,直插 2.54 mm,1×4P,,规格,0,0,2,先实点,1394 / 1456,
+P1395,连接,排母,,,直插 2.54 mm,1×5P,,规格,0,0,1,先实点,1395,
+P1396,连接,排母,BOOMELE,2.54-1*8P,直插 2.54 mm,1×8P,C27438,精确,1,1,0,有可用,1396,https://www.lcsc.com/product-detail/C27438.html
+P1397,连接,排母,,,直插 2.54 mm,1×10P,,规格,0,0,1,先实点,1397,
+P1398,电阻,精密电阻,,,0603,12.5 kΩ ±0.1%,,规格,0,0,1,先实点,1398,
+P1399,开关,轻触开关,SHOU HAN,TS4538B3J,弯脚 4.5×4.5 mm,高 3.8 mm,C2681490,精确,0,0,1,先实点,1399,https://www.lcsc.com/product-detail/C2681490.html
+P1400,开关,拨动开关,,SK12D07VG3,直插侧脚,按实物校验公共脚及孔距,,规格,0,0,1,先实点,1400,
+P1401,连接,排母,,,直插 2.54 mm,1×3P,,规格,0,0,1,先实点,1401,
+P1402,连接,排母,BOOMELE,2.54-1*4P,直插 2.54 mm,1×4P,C2718488,精确,0,0,1,先实点,1402,https://www.lcsc.com/product-detail/C2718488.html
+P1403,开关,轻触开关,Megastar,ZX-QC66-4.3TP,SMD-4P 6×6 mm,高 4.3 mm,C7470150,精确,0,0,1,先实点,1403,https://www.lcsc.com/product-detail/C7470150.html
+P1404,电源,线性稳压器,Diodes,AP2112K-3.3TRG1,SOT-25-5,3.3 V 600 mA,C51118,精确,4,4,0,有可用,1404,https://www.lcsc.com/product-detail/C51118.html
+P1405,连接,排母,,,直插 2.54 mm,1×7P,,规格,0,0,1,先实点,1405,
+P1406,连接,USB Type-C 母座,SHOU HAN,TYPE-C 6P,SMD,6P 卧贴，供电用,C456012,精确,8,8,0,有可用,1406,https://www.lcsc.com/product-detail/C456012.html
+P1407,磁性,功率电感,Coilank,NR1050M3R3N,SMD 10×10 mm,3.3 µH ±20% · Irms 7.5 A · Isat 10.7 A,C47327102,精确,3,3,0,有可用,1407,https://datasheet.lcsc.com/datasheet/pdf/3b250fb8645f5be3437a3b2f4a8cd288.pdf
+P1408,二极管,肖特基二极管,MDD,SS34,SMA / DO-214AC,40 V 3 A,C8678,精确,19,19,0,有可用,1408,https://www.lcsc.com/product-detail/C8678.html
+P1409,保护,TVS 二极管,Littelfuse,SMAJ15A,SMA / DO-214AC,单向 15 V,C148216,精确,4,4,0,有可用,1409,https://www.lcsc.com/product-detail/C148216.html
+P1410,保护,USB 静电保护,ST,USBLC6-2SC6,SOT-23-6L,5.25 V,C7519,精确,8,8,0,有可用,1410 / 1417,https://www.lcsc.com/product-detail/C7519.html
+P1411,时钟,无源晶振,HCI,0132M424000F18DTNJ,SMD3225-4P,24 MHz 18 pF ±10 ppm,C5199790,精确,4,4,0,有可用,1411,https://www.lcsc.com/product-detail/C5199790.html
+P1412,晶体管,P 沟道 MOSFET,AOS,AO3401A,SOT-23,30 V 4 A,C15127,精确,4,4,0,有可用,1412,https://www.lcsc.com/product-detail/C15127.html
+P1413,连接,白色直针座,,XH2.54 3P,直插,3P，袋写 2.54 mm,,规格,0,0,1,先实点,1413,
+P1414,模拟,模拟开关,SGMICRO,SGM3157YC6/TR,SOT-363,丝印 3157,,精确,0,0,1,先实点,1414,https://www.sg-micro.com/product/SGM3157
+P1415,电容,贴片电容,,,1206,100 nF ±10% 50 V,,规格,0,0,1,先实点,1415,
+P1416,电阻,厚膜电阻,UNI-ROYAL,0603WAF9532T5E,0603,95.3 kΩ ±1% 100 mW,C23267,精确,0,0,1,先实点,1416,https://www.lcsc.com/product-detail/C23267.html
+P1418,磁性,功率电感,Sunlord,MWSA0503S-4R7MT,SMD 5.4×5.2 mm,4.7 µH ±20% · Irms 典型 4.5 A · Isat 典型 4.6 A,C408410,精确,4,4,0,有可用,1418,https://jlcpcb.com/partdetail/Sunlord-MWSA0503S4R7MT/C408410
+P1419,电阻,薄膜电阻,Viking,ARG03BTC5362,0603,53.6 kΩ ±0.1% 100 mW,C2684559,精确,0,0,1,先实点,1419,https://www.lcsc.com/product-detail/C2684559.html
+P1420,保护,自恢复保险丝,BHFUSE,BSMD1206-150-6V,1206,6 V 1.5 A,C883132,精确,9,9,0,有可用,1420,https://www.lcsc.com/product-detail/C883132.html
+P1421,音频,音频功率放大器,MSKSEMI,MS8002D,SOP-8,单通道 AB 类差分输入,C42403122,精确,0,0,1,先实点,1421,https://www.lcsc.com/product-detail/C42403122.html
+P1422,连接,直针座,,VH3.96 3A,直插 3.96 mm,3P,,规格,0,0,1,先实点,1422,
+P1423,二极管,稳压二极管,MDD,BZT52C12,SOD-123,12 V,C173429,精确,0,0,1,先实点,1423,https://www.lcsc.com/product-detail/C173429.html
+P1424,连接,直针座,,VH3.96 2A,直插 3.96 mm,2P,,规格,0,0,1,先实点,1424,
+P1425,连接,耳机插座,,PJ-313,直插,音频座,,规格,4,4,0,有可用,1425,
+P1426,二极管,开关二极管,JSCJ,BAV199,SOT-23,丝印 JY,,精确,0,0,1,先实点,1426,
+P1427,连接,分段排针,,,直插 2.54 mm,单排，多种长度和颜色,,规格,0,0,1,先实点,1427,
+P1428,电源,线性稳压器,,XC6206P332MR,SOT-23,3.3 V，丝印 662K,,规格,0,0,2,先实点,1428 / 1447,
+P1429,光电,LED,LITEON,LTST-C190KGKT,0603,黄绿 / 普绿,C125094,精确,0,0,1,先实点,1429,https://www.lcsc.com/product-detail/C125094.html
+P1430,逻辑,三态缓冲器,TI,SN74LV1T125DBVR,SOT-23-5,单电源电平转换,C473338,精确,4,4,0,有可用,1430,https://www.lcsc.com/product-detail/C473338.html
+P1431,电容,陶瓷电容,FH,0201X104K6R3NT,0201,100 nF ±10% 6.3 V X5R,,精确,0,0,1,先实点,1431,https://www.lcsc.com/product-detail/C66938.html
+P1432,开关,拨动开关,SHOU HAN,SS12D10G5,直插 12.7×6.7 mm,袋标 SS12D10G5-7.0,C7431054,精确,0,0,1,先实点,1432,https://www.lcsc.com/product-detail/C7431054.html
+P1433,连接,卧贴针座,Megastar,ZX-MX1.25-6PWT,SMD 1.25 mm,1×6P，MX 1.25,C7430472,精确,9,9,0,有可用,1433,https://www.lcsc.com/product-detail/C7430472.html
+P1434,电容,铝电解电容,Rubycon,25ZLH470MEFC10X12.5,直插 Φ10×12.5 mm,470 µF ±20% 25 V,C338188,精确,2,2,0,有可用,1434,https://www.lcsc.com/product-detail/C338188.html
+P1435,连接,XH 直针座,JST,B8B-XH-A(LF)(SN),直插 2.50 mm,1×8P,C157972,精确,3,3,0,有可用,1435,https://www.lcsc.com/product-detail/C157972.html
+P1436,连接,双排方针,hanxia,HX PZ2.54-2x6P ZZ,直插 2.54 mm,2×6P,C32713279,精确,4,4,0,有可用,1436,https://www.lcsc.com/product-detail/C32713279.html
+P1437,电阻,绕线电阻,RESI,EWWR0003J4R00T9,轴向 Φ5.5×15 mm,4 Ω ±5% 3 W,C348876,精确,3,3,0,有可用,1437,https://www.lcsc.com/product-detail/C348876.html
+P1438,二极管,肖特基二极管,MDD,SS14,SMA / DO-214AC,40 V 1 A,C2480,精确,0,0,1,先实点,1438,https://www.lcsc.com/product-detail/C2480.html
+P1439,连接,XH 直针座,JST,B2B-XH-A(LF)(SN),直插 2.50 mm,1×2P,C158012,精确,0,0,1,先实点,1439,https://www.lcsc.com/product-detail/C158012.html
+P1440,电容,陶瓷电容,Chinocera,HGC1206R7226K160NSPJ,1206,22 µF ±10% 16 V X7R,C7472972,精确,3,3,0,有可用,1440,https://www.lcsc.com/product-detail/C7472972.html
+P1441,光电,LED,,,0603,红色,,规格,0,0,3,先实点,1441 / 1446 / 1448,
+P1442,连接,排母,,,直插 1.27 mm,1×10P,,规格,0,0,1,先实点,1442,
+P1443,连接,双排直针,,,直插 2.54 mm,2×10P,,规格,0,0,1,先实点,1443,
+P1444,连接,排母,,,直插 1.27 mm,1×3P,,规格,0,0,1,先实点,1444,
+P1445,磁性,功率电感,,2R2,SMD 7.3×6.6 mm,2.2 µH 8.5 A,,规格,5,5,0,有可用,1445,
+P1449,连接,排母,,,直插 1.27 mm,1×7P,,规格,0,0,1,先实点,1449,
+P1450,连接,单排直针,,,直插 2.00 mm,1×5P,,规格,0,0,1,先实点,1450,
+P1451,时钟,圆柱晶振,,,DT-26 Φ2×6 mm,32.768 kHz,,规格,0,0,1,先实点,1451,
+P1452,连接,双排直针,,,直插 2.54 mm,2×5P,,规格,0,0,2,先实点,1452 / 1473,
+P1453,开关,卧式轻触开关,,,直插,6×6×5 mm,,规格,0,0,1,先实点,1453,
+P1454,连接,弯针座,,XH2.54 2AW,弯插 2.54 mm,2P,,规格,0,0,1,先实点,1454,
+P1455,光电,LED,,,0603,黄绿色,,规格,0,0,1,先实点,1455,
+P1457,逻辑,施密特缓冲器,TI,SN74LVC2G17DCKR,SC-70-6,双通道,C50714,精确,3,3,0,有可用,1457,https://www.lcsc.com/product-detail/C50714.html
+P1458,连接,排母,,,直插 1.27 mm,1×5P,,规格,0,0,1,先实点,1458,
+P1459,光电,LED,,,0603,蓝色,,规格,0,0,1,先实点,1459,
+P1460,晶体管,N 沟道 MOSFET,,AO3400,SOT-23,丝印 A09T,,规格,0,0,1,先实点,1460,
+P1461,保护,TVS 二极管,MDD,SMBJ5.0A,SMB / DO-214AA,丝印 KE，5 V,,精确,0,0,1,先实点,1461,
+P1462,光电,LED,,,直插 2.54 mm,Φ3 mm 无边白发翠绿，短脚,,规格,0,0,1,先实点,1462,
+P1463,连接,排母,,,直插 1.27 mm,1×4P,,规格,0,0,1,先实点,1463,
+P1464,磁性,叠层电感,HY（宏业兴）,EBLS321609-100K,1206,10 µH ±10% 25 mA,,精确,0,0,1,先实点,1464,https://www.lcsc.com/product-detail/C963823.html
+P1465,连接,白色直针座,,,直插,目视 2P，间距未标,,待核,0,0,1,待辨认,1465,
+P1467,连接,XH 直针座,JST,B4B-XH-A(LF)(SN),直插 2.50 mm,1×4P,C144395,精确,13,13,0,有可用,1467,https://www.lcsc.com/product-detail/C144395.html
+P1468,开关,轻触开关,,,SMD-2P,3×6×2.5 mm 白色,,规格,0,0,1,先实点,1468,
+P1469,逻辑,三态缓冲器,TI,SN74LVC1G125DBVR,SOT-23-5,单总线缓冲器,C23654,精确,4,4,0,有可用,1469,https://www.lcsc.com/product-detail/C23654.html
+P1470,晶体管,NPN 三极管,,SS8050,SOT-23,丝印 Y1,,规格,0,0,1,先实点,1470,
+P1471,连接,双排直针,,,直插 2.54 mm,2×20P,,规格,0,0,1,先实点,1471,
+P1472,连接,直针座,,XH2.54 6A,直插 2.54 mm,6P,,规格,0,0,1,先实点,1472,
+P1474,保护,TVS 二极管,,SMF12A,SOD-123FL,12 V，标记 BE,,规格,0,0,1,先实点,1474,
+P1476,待辨,疑似 N 沟道 MOSFET,,SS（疑似 BSS138）,疑似 SOT-23,三脚，SS 下有点,,待核,0,0,1,待辨认,1475 / 1476,https://www.jscj-elec.com/gallery/file/BSS138%20SOT-23%20V2.1.pdf#page=1

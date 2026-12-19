@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>元器件库存 · SmallCoral</title>
+<style>
+:root{--paper:#f4f6f8;--ink:#1b3041;--sub:#557081;--line:#dce4e9;--accent:#006c5c;--light:#def3ea;--mono:Consolas,'SFMono-Regular',monospace;--font:'Segoe UI','Microsoft YaHei UI','PingFang SC',sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:14px/1.6 var(--font);color:var(--ink)}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{border:0;padding:0;background:none}button:hover,a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid #2abda0;outline-offset:2px}a{color:#007366;text-underline-offset:3px}
+.top{background:#133346;color:#ecf5f8}.bar,main{width:min(1400px,94%);margin:auto}.bar,.actions,.brand,.tools,.count,.title{display:flex;align-items:center;gap:12px}.bar,.title,.count{justify-content:space-between}
+.bar{height:64px}.brand{font:600 16px var(--mono);letter-spacing:.3px}.brand svg{color:#77e4c5}.brand small{font:13px var(--font);opacity:.78;border-left:1px solid #547080;padding-left:16px}
+.actions{font-size:13px}.actions button{color:#edf7fa;border:1px solid #77939d;padding:5px 13px;border-radius:6px}.actions button:hover{background:#285166}
+main{padding:25px 0 48px}.title{align-items:center;flex-wrap:wrap}h1{margin:0;letter-spacing:.02em;font-size:27px;line-height:1.3}p{margin:5px 0 0;color:var(--sub)}
+#totals{display:flex;align-items:center;gap:0}#totals button{padding:1px 22px;text-align:left;border-left:1px solid #cfdae2}#totals button:first-child{border:0}
+#totals b{font:600 25px var(--mono);display:block;line-height:1.15}#totals span{display:block;font-size:12px;color:var(--sub)}#totals button.on b{color:var(--accent)}
+.shell{display:grid;grid-template-columns:152px minmax(0,1fr);gap:22px;margin-top:26px;align-items:start}
+aside{position:sticky;top:12px}.asidehead{color:#617987;font-size:12px;margin:4px 0 8px 9px;letter-spacing:.12em;font-weight:600}
+#cats button{display:flex;align-items:center;justify-content:space-between;border-radius:6px;padding:6px 10px;margin-bottom:2px;width:100%;text-align:left}
+#cats button span{font:13px var(--mono);color:var(--sub)}#cats button:hover{background:#e6ecef}#cats button.on{background:#d9ede8;color:#006651;font-weight:600}#cats .on span{color:inherit}
+section{min-width:0}.tools{flex-wrap:wrap}.tools label{flex:1;min-width:180px;position:relative}.tools svg{position:absolute;left:14px;top:12px;color:#6b8797}
+input,select,.reset{border:1px solid #cbd7de;background:white;border-radius:7px;height:43px;padding:0 13px}input{width:100%;padding-left:42px}select{max-width:100%}
+.count{margin:14px 2px 9px;font-size:12px;color:var(--sub)}#counter{font-weight:600;color:#354f5f}#list{background:white;border-radius:10px;border:1px solid #d5e1e6;overflow:hidden}
+.grid{display:grid;grid-template-columns:minmax(200px,1.4fr) minmax(160px,1.25fr) minmax(85px,.63fr) 80px 90px 18px;align-items:center;gap:16px}
+.col{background:#e9eff3;padding:10px 17px;color:#486170;font-weight:600;font-size:12px}
+.row{padding:13px 17px;text-align:left;width:100%}.row:hover,.row[aria-expanded=true]{background:#f3faf8;color:var(--ink)}article{border-top:1px solid var(--line)}.row>span{min-width:0;overflow-wrap:anywhere}
+.model{display:block;font-weight:650;line-height:1.4}.mono{font:600 15px var(--mono)}.muted{color:var(--sub);font-size:12px;display:block;line-height:1.5;margin-top:3px}
+.spec{font-size:13px}.code{font:13px var(--mono)}.num{font:600 17px var(--mono);color:#006c57}.zero{font:13px var(--font);color:#778c97}
+.tag{display:inline-flex;align-items:center;font-size:12px;padding:3px 9px;background:#e8f6ef;color:#166850;border-radius:5px;justify-self:start;font-weight:600;white-space:nowrap}
+.amber{color:#95500c;background:#fff2d9}.blue{color:#415991;background:#e9effe}.gray{color:#607988;background:#eef2f5}
+.arrow{font:19px var(--mono);color:#81939c;text-align:center}.detail{background:#f3faf8;padding:2px 18px 17px}.detail h3{font-size:13px;margin:0 0 6px}
+.info{display:flex;gap:14px;align-items:center;font-size:13px;flex-wrap:wrap;padding:6px 0 10px}.info a{margin-left:auto}
+.batch{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;border-top:1px solid #d7e7e3;padding:9px 0 1px;align-items:center}.batch b{font-family:var(--mono)}.batch p{flex:1;min-width:180px;margin:0;font-size:12px}.see{color:var(--accent);text-decoration:underline}
+#empty{padding:55px 15px;text-align:center}#notice{padding:9px 14px;margin:15px 0 0;background:#fff8dc;color:#765322;border-radius:6px}
+footer{margin-top:16px;color:var(--sub);font-size:12px}dialog{max-width:min(94vw,1050px);border:0;padding:12px;border-radius:12px}dialog::backdrop{background:#112937c9}dialog img{max-width:100%;max-height:78vh;display:block;margin:auto}dialog .title{margin-bottom:8px}dialog button{padding:5px 15px}
+@media(max-width:1090px){.shell{display:block}aside{position:static}.asidehead{display:none}#cats{display:flex;gap:4px;overflow:auto;margin:0 0 12px}#cats button{width:auto;gap:8px;white-space:nowrap}#totals button{padding:1px 13px}}
+@media(max-width:800px){.grid{grid-template-columns:1fr 76px;gap:6px 10px}.col,.arrow,.brand small,.actions span{display:none}#totals{width:100%;justify-content:space-between;margin-top:5px}#totals button{padding:0 10px}#totals button:first-child{padding:0 7px 0 0}#totals b{font-size:22px}
+.row .spec{grid-column:1;grid-row:2}.row .num,.row .zero{grid-column:2;grid-row:1;justify-self:end}.row .tag{grid-column:2;grid-row:2;justify-self:end}.row .code{grid-column:1;grid-row:3;color:var(--sub);font-size:12px}.row .code .muted{display:inline;margin-left:8px}.tools label{flex-basis:100%}.tools{gap:7px}.tools select{flex:1;font-size:13px}.bar{height:58px}.shell{margin-top:15px}.count span:last-child{display:none}.title p{font-size:13px}h1{font-size:23px}.model.mono{font-size:14px}.info a{margin-left:0}}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar">
+<div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="7" width="18" height="18" rx="3"/><path d="M12 2v5m8-5v5M12 25v5m8-5v5M2 12h5m-5 8h5m18-8h5m-5 8h5M20 12h-8v8h8"/></svg>SmallCoral <small>个人元器件库</small></div>
+<div class="actions"><span id="date"></span><button id="linkPics" type="button">关联本机原图</button></div>
+</div></header>
+<main>
+<div class="title"><div><h1>元器件库存</h1><p>先看手头有什么，再核对规格。袋标数和约数不计入可用量。</p></div><div id="totals"></div></div>
+<div id="notice" role="status" hidden></div>
+<div class="shell">
+<aside><div class="asidehead">按类别筛选</div><nav id="cats" aria-label="器件类别"></nav></aside>
+<section>
+<div class="tools"><label><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="q" aria-label="搜索库存" placeholder="搜型号、规格、立创编号或照片编号"></label>
+<select id="state" aria-label="库存筛选"><option value="">全部库存</option><option value="ready">有可用量</option><option value="check">含待点批次</option><option value="hold">待辨认</option><option value="out">已用完</option></select>
+<select id="order" aria-label="排序"><option value="prefer">可用优先</option><option value="pid">物料编号</option><option value="qty">数量从多到少</option></select>
+<button type="button" id="clear" class="reset">重置</button></div>
+<div class="count"><span id="counter" aria-live="polite"></span><span>点开一行，查看照片编号、原袋数量和校准记录</span></div>
+<div id="list"><div class="grid col"><span>型号 / 品名</span><span>规格 / 封装</span><span>立创 / 物料</span><span>可用件数</span><span>状态</span><span></span></div><div id="rows"></div></div>
+<footer>所有数量以批次为准。已核数含待辨认实物，选用前仍需核对参数与引脚。<br>原图仅在你选择本机目录并点开照片后读取，不上传。关闭页面即断开目录关联。</footer>
+</section></div></main>
+<dialog id="viewer"><div class="title"><b id="picname"></b><button id="close" type="button">关闭 ×</button></div><img alt="本机库存核对照片" id="preview"></dialog>
+<script type="application/json" id="payload">__STOCK__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const all=JSON.parse($('payload').textContent);
+const h=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=x=>String(x).toLowerCase().replace(/μ|µ/g,'u').replace(/×/g,'x').replace(/\s+/g,'');
+const words=p=>norm([p.物料ID,p.类别,p.品名,p.型号或丝印,p.品牌,p.规格,p.封装,p.立创编号,p.识别,p.照片编号,...p.批次.map(b=>b.批次ID),...p.核对.map(b=>'IMG_'+b.照片编号+'.JPG')].join(' '));
+let cat='',selected='',dir=null,blob='';
+const counts={};
+for(const p of all){counts[p.类别]=(counts[p.类别]||0)+1;p.text=words(p)}
+const filters={ready:p=>p.可用件数>0,check:p=>p.待点批数>0,hold:p=>p.识别==='待核',out:p=>p.库存状态==='用完'};
+const sum=k=>all.reduce((n,p)=>n+p[k],0);
+$('date').textContent='更新于 '+all.flatMap(p=>p.批次.map(b=>b.日期)).sort().at(-1);
+$('cats').innerHTML=[['',all.length],...Object.entries(counts).sort((a,b)=>b[1]-a[1])].map(([k,n])=>'<button data-cat="'+h(k)+'">'+h(k||'全部类别')+'<span>'+n+'</span></button>').join('');
+$('totals').innerHTML=[['',all.length,'物料条目'],['ready',sum('可用件数'),'可用件数'],['check',sum('待点批数'),'待点批次'],['hold',all.filter(filters.hold).length,'待辨条目']].map(([s,n,k])=>'<button data-state="'+s+'"><b>'+n+'</b><span>'+k+'</span></button>').join('');
+function detail(p){
+ let title='<div class="info"><b>'+h(p.物料ID)+'</b><span>识别 · '+h(p.识别)+'</span><span>已核 '+p.已核件数+' 件</span><span>待点 '+p.待点批数+' 批</span>'+(p.参考资料?'<a rel="noreferrer noopener" target="_blank" href="'+h(p.参考资料)+'">查看参考资料 ↗</a>':'')+'</div>';
+ for(const b of p.批次){
+  title+='<div class="batch"><b>'+h(b.批次ID)+'</b><span>'+h(b.日期)+' · '+h(b.依据)+'</span><strong>'+(b.余额==null?'未实点':'余额 '+b.余额+' 件')+'</strong></div>';
+  for(const a of p.核对.filter(a=>a.批次ID===b.批次ID)){
+   const photo=h(a.照片编号);
+   const pic=dir?'<button class="see" data-pic="'+photo+'">照片 '+photo+' ↗</button>':'照片 '+photo;
+   const notes=[a.袋标数!==''?'袋标 '+a.袋标数:'',a.数量依据+(a.读数!==''?' '+a.读数:'')].filter(Boolean).join(' → ');
+   title+='<div class="batch"><span>'+pic+'</span><span>'+h(notes)+'</span><p>'+h(a.备注)+'</p></div>';
+  }
+ }
+ return '<div class="detail">'+title+'</div>';
+}
+function row(p){
+ const open=p.物料ID===selected, color=p.识别==='待核'?'blue':p.可用件数?'':p.待点批数?'amber':'gray';
+ const sub=[p.品牌,p.型号或丝印?p.品名:p.类别].filter(Boolean).join(' · ');
+ return '<article><button type="button" class="grid row" aria-expanded="'+open+'" data-id="'+h(p.物料ID)+'">'+
+ '<span><span class="model '+(p.型号或丝印?'mono':'')+'">'+h(p.型号或丝印||p.品名)+'</span><span class="muted">'+h(sub)+'</span></span>'+
+ '<span class="spec">'+h(p.规格)+'<span class="muted">'+h(p.封装)+'</span></span>'+
+ '<span class="code">'+h(p.立创编号||'—')+'<span class="muted">'+h(p.物料ID)+'</span></span>'+
+ (p.可用件数?'<span class="num">'+p.可用件数+'</span>':'<span class="zero">'+(p.库存状态==='用完'?'0':'—')+'</span>')+
+ '<span class="tag '+color+'">'+p.库存状态+'</span><span class="arrow">'+(open?'−':'+')+'</span></button>'+(open?detail(p):'')+'</article>';
+}
+function draw(){
+ const q=$('q').value.trim().split(/\s+/).map(norm),mode=$('state').value;
+ const out=all.filter(p=>(!cat||cat===p.类别)&&(!mode||filters[mode](p))&&q.every(w=>p.text.includes(w)));
+ const weight=p=>p.可用件数?(p.识别==='精确'?0:1):(p.识别==='待核'?3:2);
+ const sort=$('order').value;
+ out.sort((a,b)=>(sort==='prefer'?weight(a)-weight(b):sort==='qty'?b.可用件数-a.可用件数:0)||a.物料ID.localeCompare(b.物料ID));
+ $('counter').textContent=(cat||'全部')+' · '+out.length+' 个条目 / '+out.reduce((n,p)=>n+p.可用件数,0)+' 件可用';
+ $('rows').innerHTML=out.map(row).join('')||'<div id="empty">没有符合条件的器件，试试其他型号或重置筛选。</div>';
+ document.querySelectorAll('[data-cat],[data-state]').forEach(el=>{const on=el.hasAttribute('data-cat')?cat===el.dataset.cat:mode===el.dataset.state;
+ el.classList.toggle('on',on);el.setAttribute('aria-pressed',on)});
+}
+function reset(){cat='';selected='';$('q').value='';$('state').value='';$('order').value='prefer';draw()}
+$('cats').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.cat;draw()}};
+$('totals').onclick=e=>{const b=e.target.closest('button');if(b){reset();$('state').value=b.dataset.state;draw()}};
+$('q').oninput=draw;$('order').onchange=draw;$('state').onchange=draw;$('clear').onclick=reset;
+function notice(message){$('notice').textContent=message;$('notice').hidden=!message}
+$('linkPics').onclick=async()=>{
+ if(dir){dir=null;$('linkPics').textContent='关联本机原图';notice('已断开本地目录。');draw();return}
+ if(!window.showDirectoryPicker){notice('请使用桌面版 Chrome 或 Edge 打开本地文件。也可按照片编号在原目录手动核对。');return}
+ try{dir=await window.showDirectoryPicker({mode:'read'});$('linkPics').textContent='断开原图';notice('已关联。展开物料并点击照片编号，仅在本地查看对应 JPG。');draw()}
+ catch(err){if(err.name!=='AbortError')notice('未能关联，请按编号在本机核对。')}
+};
+$('rows').onclick=async e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.id){selected=selected===b.dataset.id?'':b.dataset.id;draw();
+  document.querySelector('[data-id="'+b.dataset.id+'"]').focus({preventScroll:true});return}
+ if(b.dataset.pic&&dir){
+   const name='IMG_'+b.dataset.pic+'.JPG';
+   try{const file=await (await dir.getFileHandle(name)).getFile();
+     blob=URL.createObjectURL(file);$('picname').textContent=name;$('preview').src=blob;$('viewer').showModal()}
+   catch{notice('无法读取 '+name+'，请核对照片目录。')}
+ }
+};
+$('close').onclick=()=>$('viewer').close();
+$('viewer').onclose=()=>{URL.revokeObjectURL(blob);blob='';$('preview').removeAttribute('src')};
+draw();
+</script>
+</body>
+</html>
